@@ -1,0 +1,19 @@
+[browser]
+gatherUsageStats = false      # não envia estatísticas de uso
+
+[server]
+address = "localhost"         # responde só neste computador
+showEmailPrompt = false       # não pede e-mail na primeira vez
+
+[client]
+toolbarMode = "minimal"       # esconde botões de desenvolvedor
+
+[theme]                       # cores da seção 7.6
+base = "light"
+backgroundColor = "#f2f3f0"
+secondaryBackgroundColor = "#e6e9e7"
+textColor = "#15212b"
+primaryColor = "#1f4e6b"
+borderColor = "#c9d0d3"
+font = "'IBM Plex Sans', 'Segoe UI', sans-serif"   # usa a Plex só se ela estiver instalada
+baseRadius = "2px"

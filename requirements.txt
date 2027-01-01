@@ -1,0 +1,8 @@
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+openpyxl==3.1.5
+streamlit==1.69.0
+plotly==7.3.0
+pytest==9.2.0
+statsmodels==0.15.0   # só nos testes, para conferir a ANOVA por outro caminho

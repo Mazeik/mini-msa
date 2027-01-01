@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+~$*
+
+# O que o aplicativo gera
+saidas/*
+!saidas/.gitkeep
+
+# Planilhas: só o exemplo fictício e o modelo vazio sobem. Dado de empresa nunca entra aqui.
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+!dados/modelo_msa.xlsx
+!dados/exemplo_msa.xlsx
+
+# Imagens de versões antigas das telas
+docs/tela_*
+!docs/tela_resumo_4.jpg
+!docs/tela_historico_2.jpg
